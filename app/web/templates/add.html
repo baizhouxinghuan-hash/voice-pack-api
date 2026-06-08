@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>添加语音 - VoicePack</title>
+    <link rel="stylesheet" href="/web/static/style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="logo">🎵 Voice<span>Pack</span></div>
+        <div class="nav-links">
+            <a href="/web">语音列表</a>
+            <a href="/web/add" class="active">添加语音</a>
+            <a href="/docs" target="_blank">API 文档</a>
+        </div>
+    </nav>
+
+    <!-- 主内容 -->
+    <div class="container">
+        <div class="page-header">
+            <h1>➕ 添加语音</h1>
+            <a href="/web" class="btn btn-secondary">← 返回列表</a>
+        </div>
+
+        <!-- 消息提示 -->
+        <div id="message-container"></div>
+
+        <!-- 表单 -->
+        <div class="form-container">
+            <form id="add-form" enctype="multipart/form-data">
+                <div class="form-group">
+                    <label for="file">音频文件 *</label>
+                    <input type="file" id="file" name="file" accept=".mp3,.wav,.ogg,.m4a,.aac" required>
+                    <div class="hint">支持 MP3 / WAV / OGG / M4A / AAC 格式，最大 20MB</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="category">分类</label>
+                    <input type="text" id="category" name="category" placeholder="例如: funny, angry, greet">
+                    <div class="hint">可选，用于分类筛选</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="tags">标签</label>
+                    <input type="text" id="tags" name="tags" placeholder="例如: 搞笑, 哈哈, 离谱">
+                    <div class="hint">多个标签用逗号分隔</div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">上传语音</button>
+                    <a href="/web" class="btn btn-secondary">取消</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="/web/static/app.js"></script>
+</body>
+</html>

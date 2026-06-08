@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual Environment
+venv/
+env/
+.venv/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Project specific
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+storage/voices/*
+!storage/voices/.gitkeep
+
+# Logs
+*.log
+logs/
+
+# OS
+Thumbs.db
+Desktop.ini

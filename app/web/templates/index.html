@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>语音表情包管理后台</title>
+    <link rel="stylesheet" href="/web/static/style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="logo">🎵 Voice<span>Pack</span></div>
+        <div class="nav-links">
+            <a href="/web" class="active">语音列表</a>
+            <a href="/web/add">添加语音</a>
+            <a href="/docs" target="_blank">API 文档</a>
+        </div>
+    </nav>
+
+    <!-- 主内容 -->
+    <div class="container">
+        <div class="page-header">
+            <h1>📋 语音列表</h1>
+            <a href="/web/add" class="btn btn-primary">+ 添加语音</a>
+        </div>
+
+        <!-- 消息提示 -->
+        <div id="message-container"></div>
+
+        <!-- 语音表格 -->
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>分类</th>
+                        <th>标签</th>
+                        <th>音频</th>
+                        <th>创建时间</th>
+                        <th>操作</th>
+                    </tr>
+                </thead>
+                <tbody id="voice-table-body">
+                    <tr>
+                        <td colspan="6" style="text-align:center;padding:40px;">加载中...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- 分页 -->
+        <div class="pagination" id="pagination"></div>
+    </div>
+
+    <script src="/web/static/app.js"></script>
+</body>
+</html>
